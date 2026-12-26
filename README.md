@@ -17,9 +17,9 @@
 
 ### 🟣 ABOUT
 
-**DevOps & Cloud Engineer**
+**Master's in DevOps · AI + DevOps Engineer**
 
-RHCSA Certified · Open Source · AI
+RHCSA Certified · Open Source · Medium Writer
 
 </td>
 <td width="50%" bgcolor="#202B3F">
@@ -54,6 +54,15 @@ Elastic · Kubernetes · LLMs
 </tr>
 </table>
 
+
+## 🎯 WHAT I DO
+
+- 🎓 **Master's in DevOps** — building AI-powered DevOps tools for automation, observability and reliability
+- 🤖 **AI × DevOps** — LLM tooling, local RAG, prompt/token optimization
+- ✍️ **Writing** — practical DevOps & AI articles on [Medium](https://shiv-jani.medium.com)
+- 🌱 **Open Source** — building in public and contributing to community projects
+- 📣 **Also helping** — social media marketing & Meta Ads for tech communities and brands
+
 ## ⚙️ TECH STACK
 
 <p align="center">
@@ -68,38 +77,58 @@ Elastic · Kubernetes · LLMs
 
 ### 🟣 TokenSentry
 
-AI Prompt & Token Optimization
+AI prompt & token optimization — model-aware analyzer with local-first processing
 
 [↗ Explore Repository](https://github.com/Jani-shiv/TokenSentry)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔵 Elastic Community Studio
+### 🟢 RHCSA Study Guide
 
-Elastic Image Search Demo
+Interactive EX200 study guide — 17 Linux topics with hands-on examples
 
-[↗ Explore Repository](https://github.com/Jani-shiv/elastic-community-studio)
+[↗ Explore Repository](https://github.com/Jani-shiv/rhcsa-study-guide)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🟢 InfraFable
+### 🔵 kube-triage
 
-Engineering & Open Source
+Kubernetes troubleshooting toolkit (Go)
 
-[↗ Explore Organization](https://github.com/InfraFable)
+[↗ Explore Repository](https://github.com/Jani-shiv/kube-triage)
 
 </td>
 <td width="50%" valign="top">
 
-### 🟠 More Experiments
+### 🟠 pipeline-doctor
 
-Tools, Automation & Projects
+CI/CD pipeline diagnostics (Python)
 
-[↗ All Repositories](https://github.com/Jani-shiv?tab=repositories)
+[↗ Explore Repository](https://github.com/Jani-shiv/pipeline-doctor)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🟣 Elastic Observability Lab
+
+OpenTelemetry + FastAPI + Elastic Stack observability platform
+
+[↗ Explore Repository](https://github.com/Jani-shiv/elastic-observability-lab)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟢 Elastic Community Studio
+
+AI-powered, brand-compliant poster automation for Elastic User Groups
+
+[↗ Explore Repository](https://github.com/Jani-shiv/elastic-community-studio)
 
 </td>
 </tr>
