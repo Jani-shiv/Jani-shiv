@@ -1871,7 +1871,7 @@
 
       <g transform="translate(452, 124)">
         <title>2026-07-25: 27 contributions</title>
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ff7a4d" opacity="0"/>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffaa8c" opacity="0"/>
         
                 <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="3030ms" fill="freeze"/>
                 <animateTransform attributeName="transform" type="scale" from="0.5" to="1" dur="200ms" begin="3030ms" fill="freeze"/>
@@ -1925,7 +1925,7 @@
 
       <g transform="translate(466, 110)">
         <title>2026-07-31: 13 contributions</title>
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffaa8c" opacity="0"/>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffd6cc" opacity="0"/>
         
                 <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="3120ms" fill="freeze"/>
                 <animateTransform attributeName="transform" type="scale" from="0.5" to="1" dur="200ms" begin="3120ms" fill="freeze"/>
@@ -1943,7 +1943,7 @@
 
       <g transform="translate(480, 40)">
         <title>2026-08-02: 23 contributions</title>
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ff7a4d" opacity="0"/>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffaa8c" opacity="0"/>
         
                 <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="3150ms" fill="freeze"/>
                 <animateTransform attributeName="transform" type="scale" from="0.5" to="1" dur="200ms" begin="3150ms" fill="freeze"/>
@@ -2834,7 +2834,7 @@
 
       <g transform="translate(676, 54)">
         <title>2026-11-09: 13 contributions</title>
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffaa8c" opacity="0"/>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffd6cc" opacity="0"/>
         
                 <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="4635ms" fill="freeze"/>
                 <animateTransform attributeName="transform" type="scale" from="0.5" to="1" dur="200ms" begin="4635ms" fill="freeze"/>
@@ -2861,7 +2861,7 @@
 
       <g transform="translate(676, 96)">
         <title>2026-11-12: 24 contributions</title>
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ff7a4d" opacity="0"/>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffaa8c" opacity="0"/>
         
                 <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="4680ms" fill="freeze"/>
                 <animateTransform attributeName="transform" type="scale" from="0.5" to="1" dur="200ms" begin="4680ms" fill="freeze"/>
@@ -2897,7 +2897,7 @@
 
       <g transform="translate(690, 54)">
         <title>2026-11-16: 13 contributions</title>
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffaa8c" opacity="0"/>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffd6cc" opacity="0"/>
         
                 <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="4740ms" fill="freeze"/>
                 <animateTransform attributeName="transform" type="scale" from="0.5" to="1" dur="200ms" begin="4740ms" fill="freeze"/>
@@ -3265,8 +3265,8 @@
       </g>
 
       <g transform="translate(774, 40)">
-        <title>2026-12-27: 15 contributions</title>
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="#ffaa8c" opacity="0"/>
+        <title>2026-12-27: 55 contributions</title>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="#FF6B35" opacity="0"/>
         
                 <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="5355ms" fill="freeze"/>
                 <animateTransform attributeName="transform" type="scale" from="0.5" to="1" dur="200ms" begin="5355ms" fill="freeze"/>
