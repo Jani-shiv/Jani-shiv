@@ -124,8 +124,7 @@ AI-powered, brand-compliant poster automation for Elastic User Groups.
 ## 📊 By the Numbers
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jani-shiv&show_icons=true&theme=default&hide_border=true&bg_color=f7f2e7&title_color=111111&icon_color=b91c1c&text_color=222222"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jani-shiv&layout=compact&theme=default&hide_border=true&bg_color=f7f2e7&title_color=111111&text_color=222222"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jani-shiv&bg_color=f7f2e7&color=111111&line=b91c1c&point=b91c1c&area=true&hide_border=true"/>
 </p>
 
 <p align="center">
