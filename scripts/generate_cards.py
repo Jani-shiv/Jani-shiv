@@ -420,6 +420,29 @@ def generate_repo_card(repo: dict, card_index: int, font_urls: dict[str, str]) -
 def generate_contribution_graph(data: dict, card_index: int, font_urls: dict[str, str]) -> str:
     c = COLORS["dark"]
     weeks = data.get("weeks", [])
+    if isinstance(weeks, dict):
+        weeks = list(weeks.values())
+    _normalized_weeks = []
+    for _week in weeks if isinstance(weeks, list) else []:
+        _days = (_week.get("contributionDays") or _week.get("days") or []) if isinstance(_week, dict) else _week
+        if not isinstance(_days, list):
+            continue
+        _normalized_days = []
+        for _day in _days:
+            if isinstance(_day, dict):
+                _count = _day.get("count", _day.get("contributionCount", 0))
+                _date = _day.get("date", "")
+            elif isinstance(_day, (int, float)):
+                _count, _date = _day, ""
+            else:
+                continue
+            try:
+                _count = int(_count)
+            except (TypeError, ValueError):
+                _count = 0
+            _normalized_days.append({"count": _count, "date": _date if isinstance(_date, str) else ""})
+        _normalized_weeks.append(_normalized_days)
+    weeks = _normalized_weeks
 
     font_css = (
         font_face_css("ProfileFont", font_urls.get("600", ""), "600")
