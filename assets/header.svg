@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<rect width="1200" height="340" fill="#f7f2e7"/>
+<rect x="24" y="24" width="1152" height="292" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="34" y="34" width="1132" height="272" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="600" y="78" text-anchor="middle" font-family="Georgia,serif" font-size="21" letter-spacing="6" fill="#555">AHMEDABAD · GUJARAT · EST. IN PUBLIC</text>
+<line x1="90" y1="96" x2="1110" y2="96" stroke="#1a1a1a" stroke-width="2"/>
+<text x="600" y="185" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-size="96" letter-spacing="4" fill="#111">SHIV JANI</text>
+<line x1="90" y1="212" x2="1110" y2="212" stroke="#b91c1c" stroke-width="4"/>
+<text x="600" y="252" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#222">Master's in DevOps · AI × DevOps Engineer</text>
+<text x="600" y="292" text-anchor="middle" font-family="Georgia,serif" font-size="19" letter-spacing="3" fill="#444">BUILD · AUTOMATE · OBSERVE — ONE COMMIT AT A TIME</text>
+</svg>
