@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+<rect width="1200" height="120" fill="#f7f2e7"/>
+<line x1="60" y1="34" x2="1140" y2="34" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="60" y1="42" x2="1140" y2="42" stroke="#b91c1c" stroke-width="2"/>
+<text x="600" y="84" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="24" fill="#222">— 30 —  Engineer the future, one commit at a time.</text>
+</svg>
