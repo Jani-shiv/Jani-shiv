@@ -52,7 +52,7 @@
     <a href="https://github.com/Jani-shiv" target="_blank" rel="noopener" class="tile-1-0">
       <rect x="0" y="0" width="325" height="180" rx="16" fill="#0d1f2d" stroke="#30363d" stroke_width="1"/>
       <text x="24" y="55" font-family="ProfileFont" font-size="40">📊</text>
-      <text x="162.5" y="105" font-family="ProfileFont" font-size="32" font-weight="600" fill="#ffffff" text-anchor="middle" class="stat-value tile-1-0">746</text>
+      <text x="162.5" y="105" font-family="ProfileFont" font-size="32" font-weight="600" fill="#ffffff" text-anchor="middle" class="stat-value tile-1-0">810</text>
       <text x="162.5" y="140" font-family="ProfileFont" font-size="14" fill="#9198a1" text-anchor="middle" class="tile-1-0">Total Contributions</text>
     </a>
 
@@ -66,7 +66,7 @@
     <a href="https://github.com/Jani-shiv" target="_blank" rel="noopener" class="tile-1-2">
       <rect x="674" y="0" width="325" height="180" rx="16" fill="#12261b" stroke="#30363d" stroke_width="1"/>
       <text x="698" y="55" font-family="ProfileFont" font-size="40">⚡</text>
-      <text x="836.5" y="105" font-family="ProfileFont" font-size="32" font-weight="600" fill="#ffffff" text-anchor="middle" class="stat-value tile-1-2">74</text>
+      <text x="836.5" y="105" font-family="ProfileFont" font-size="32" font-weight="600" fill="#ffffff" text-anchor="middle" class="stat-value tile-1-2">75</text>
       <text x="836.5" y="140" font-family="ProfileFont" font-size="14" fill="#9198a1" text-anchor="middle" class="tile-1-2">Active Days</text>
     </a>
 
