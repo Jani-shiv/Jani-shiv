@@ -122,14 +122,14 @@
       </g>
 
       <g class="bar-6">
-        <rect x="540" y="162.33009708737865" width="60" height="77.66990291262135" rx="4" fill="#FF6B35"/>
+        <rect x="540" y="165.24271844660194" width="60" height="74.75728155339806" rx="4" fill="#FF6B35"/>
         
-            <animate attributeName="height" from="0" to="77.66990291262135" dur="600ms" begin="480ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
-            <animate attributeName="y" from="240" to="162.33009708737865" dur="600ms" begin="480ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+            <animate attributeName="height" from="0" to="74.75728155339806" dur="600ms" begin="480ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+            <animate attributeName="y" from="240" to="165.24271844660194" dur="600ms" begin="480ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
 
-        <text x="570.0" y="265" font-family="ProfileFont" font-size="11" fill="#9198a1" text-anchor="middle">Jul</text>
-        <text x="570.0" y="154.33009708737865" font-family="ProfileFont" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle" opacity="0">
-          <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="1080ms" fill="freeze"/>80
+        <text x="570.0" y="265" font-family="ProfileFont" font-size="11" fill="#9198a1" text-anchor="middle">Aug</text>
+        <text x="570.0" y="157.24271844660194" font-family="ProfileFont" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle" opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="1080ms" fill="freeze"/>77
         </text>
       </g>
 
@@ -182,14 +182,14 @@
       </g>
 
       <g class="bar-11">
-        <rect x="940" y="106.99029126213591" width="60" height="133.0097087378641" rx="4" fill="#FF6B35"/>
+        <rect x="940" y="92.42718446601941" width="60" height="147.5728155339806" rx="4" fill="#FF6B35"/>
         
-            <animate attributeName="height" from="0" to="133.0097087378641" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
-            <animate attributeName="y" from="240" to="106.99029126213591" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+            <animate attributeName="height" from="0" to="147.5728155339806" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+            <animate attributeName="y" from="240" to="92.42718446601941" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
 
         <text x="970.0" y="265" font-family="ProfileFont" font-size="11" fill="#9198a1" text-anchor="middle">Dec</text>
-        <text x="970.0" y="98.99029126213591" font-family="ProfileFont" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle" opacity="0">
-          <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="1480ms" fill="freeze"/>137
+        <text x="970.0" y="84.42718446601941" font-family="ProfileFont" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle" opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="1480ms" fill="freeze"/>152
         </text>
       </g>
 
@@ -204,7 +204,7 @@
     </g>
     <g transform="translate(300, 30)">
       <rect x="0" y="0" width="280" height="50" rx="8" fill="#12261b"/>
-      <text x="140" y="22" font-family="ProfileFont" font-size="20" font-weight="600" fill="#3fb950" text-anchor="middle" class="stat-value">75</text>
+      <text x="140" y="22" font-family="ProfileFont" font-size="20" font-weight="600" fill="#3fb950" text-anchor="middle" class="stat-value">76</text>
       <text x="140" y="42" font-family="ProfileFont" font-size="11" fill="#9198a1" text-anchor="middle">Active Days</text>
     </g>
     <g transform="translate(600, 30)">
