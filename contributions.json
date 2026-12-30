@@ -1,9 +1,9 @@
 {
   "username": "Jani-shiv",
-  "total_contributions": 825,
+  "total_contributions": 835,
   "current_streak": 1,
   "longest_streak": 6,
-  "active_days": 76,
+  "active_days": 77,
   "busiest_day": {
     "date": "2026-12-27",
     "count": 108
@@ -38,12 +38,12 @@
       "count": 77
     },
     {
-      "month": "Aug",
-      "count": 77
-    },
-    {
       "month": "Sep",
       "count": 65
+    },
+    {
+      "month": "Oct",
+      "count": 59
     },
     {
       "month": "Oct",
@@ -55,16 +55,12 @@
     },
     {
       "month": "Dec",
-      "count": 152
+      "count": 162
     }
   ],
   "weeks": [
     {
       "contributionDays": [
-        {
-          "date": "2025-12-29",
-          "contributionCount": 0
-        },
         {
           "date": "2025-12-30",
           "contributionCount": 0
@@ -1731,7 +1727,11 @@
         },
         {
           "date": "2026-12-29",
-          "contributionCount": 8
+          "contributionCount": 16
+        },
+        {
+          "date": "2026-12-30",
+          "contributionCount": 2
         }
       ]
     }
@@ -1793,5 +1793,5 @@
       "html_url": "https://github.com/Jani-shiv/Django-Beginning-Task"
     }
   ],
-  "generated_at": "2026-12-29T14:23:28.935316Z"
+  "generated_at": "2026-12-30T13:30:35.742995Z"
 }
