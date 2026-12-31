@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="THE DAILY BUILD — Shiv Jani, Master's in DevOps" width="100%" />
+  <img src="./assets/header.svg?v=2" alt="THE DAILY BUILD — Shiv Jani, Master's in DevOps" width="100%" />
 </p>
 
 <h3 align="center">AI × DevOps Engineer &nbsp;·&nbsp; Elastic UG Gujarat Chapter Leader &nbsp;·&nbsp; RHCSA</h3>
