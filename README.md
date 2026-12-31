@@ -1,48 +1,38 @@
 <p align="center">
-  <img src="./assets/header.svg?v=2" alt="THE DAILY BUILD — Shiv Jani, Master's in DevOps" width="100%" />
+  <img src="./assets/header.svg" width="100%" alt="Shiv Jani — Master's in DevOps, AI × DevOps Engineer"/>
 </p>
 
-<h3 align="center">AI × DevOps Engineer &nbsp;·&nbsp; Elastic UG Gujarat Chapter Leader &nbsp;·&nbsp; RHCSA</h3>
-
 <p align="center">
-  <a href="https://linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://shiv-jani.medium.com"><img src="https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://hub.docker.com/u/shivjani712"><img src="https://img.shields.io/badge/Docker_Hub-shivjani712-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Jani-shiv&style=for-the-badge&color=0e75b6&label=Profile+Views" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://shiv-jani.medium.com"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white"/></a>
+  <a href="https://hub.docker.com/u/jani712"><img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=flat-square&logo=docker&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Jani-shiv&style=flat-square&color=b91c1c&label=READERS"/>
 </p>
 
 ---
 
-## 🗞️ The Front Page
+## 🗞️ Front Page
 
-> **AHMEDABAD, INDIA** — A local engineer, identified as **Shiv Jani**, has reportedly automated yet another manual process, bringing his total count of "things that now deploy themselves" to a number witnesses describe as "frankly concerning." He was last seen whispering *"but what if it was a pipeline?"* to a coffee machine. The coffee machine now has a health-check endpoint.
+> **RHCSA-certified DevOps engineer, Elastic User Group Gujarat Chapter Leader, and open-source contributor** — building AI-powered tools for automation, observability and reliability, and writing about it on Medium.
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="50%" valign="top">
 
-### 👤 About the Editor-in-Chief
-
-🎓 **Master's in DevOps** — the foundation of it all
-
-☁️ **DevOps & Cloud Engineer** building infrastructure that doesn't wake people up at 3 AM (mostly)
-
-🤖 Building at the intersection of **AI × DevOps** — even the robots need someone to deploy them
-
-🐧 **RHCSA-certified Linux enthusiast** — daily driver, first love, occasional nemesis
-
-☸️ Deep in **Kubernetes, GitOps & cloud-native** everything
-
-✍️ Writes **daily** on Medium about DevOps, Kubernetes & AI infra
-
-🎯 *"If you did it twice, automate it. If you did it once, you probably will do it twice."*
+### The Beat
+- 🎓 **Master's in DevOps** — AI-powered DevOps tooling
+- 🤖 **AI × DevOps** — LLM tooling, local RAG, token optimization
+- 🔭 **Observability** — Elastic Stack, OpenTelemetry, Kubernetes
+- ✍️ **Writing** — practical DevOps & AI on [Medium](https://shiv-jani.medium.com)
 
 </td>
-<td width="42%" valign="top">
+<td width="50%" valign="top">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jani-shiv&theme=tokyo-night&hide_border=true" alt="By the numbers" width="100%" />
-
-<img src="https://streak-stats.demolab.com?user=Jani-shiv&theme=graywhite&hide_border=true&background=F7F3E9&ring=1A1A1A&fire=B91C1C&currStreakLabel=1A1A1A&sideLabels=1A1A1A&dates=555555" alt="Streak" width="100%" />
+### Also in This Edition
+- 🌱 **Open Source** — contributing to Elastic, Grafana & Kubernetes
+- 👥 **Community** — Elastic User Group Gujarat, Chapter Leader
+- 📣 **Helping brands** — social media marketing & Meta Ads
+- 📍 **Dateline** — Ahmedabad, Gujarat, India
 
 </td>
 </tr>
@@ -50,95 +40,93 @@
 
 ---
 
-## 📋 Today's Headlines
+## 🌍 Open-Source Wire
 
-| Section | Story |
-|---|---|
-| **A1 · Infrastructure** | Kubernetes cluster achieves 99.99% uptime; engineer still refreshes Grafana every 4 minutes "just in case" |
-| **A2 · CI/CD** | Pipeline goes green on first try; team investigates possible witchcraft |
-| **B1 · Cloud** | AWS bill comes in under budget; finance department requests recount |
-| **B2 · Containers** | Docker image shrinks from 2.1 GB to 47 MB; "I just removed node_modules," hero explains |
-| **C1 · Linux** | Man configures his system perfectly, tells everyone within a 5 km radius |
-| **C2 · Security** | Secrets found in .env; .env found in git history; history rewritten at 3 AM |
+*Latest dispatches — contributions to the projects I use every day:*
 
----
-
-## 🛠️ The Toolbox — *Classified Ads*
-
-**☁️ CLOUD & INFRASTRUCTURE** — *For sale: one slightly used EC2 instance, barely haunted*
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-
-**🐳 CONTAINERS & ORCHESTRATION** — *Lost: one pod. Last seen in CrashLoopBackOff. Reward offered.*
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
-
-**🔄 CI/CD & GITOPS** — *Wanted: green checkmarks. Will trade sleep.*
-
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-
-**📊 MONITORING & OBSERVABILITY** — *Weather report: 100% chance of dashboards*
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-
-**💻 LANGUAGES & SYSTEMS** — *Personals: Bash script seeks cron job for long-term relationship*
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+| Project | Contribution | Status |
+|---|---|---|
+| **elastic/docs-builder** | [Render generated setting names as inline code](https://github.com/elastic/docs-builder/pull/5478) | 🔍 In review |
+| **grafana/alloy** | [Remove deprecated batch processor from OTel guide](https://github.com/grafana/alloy/pull/8081) | 🔍 In review |
+| **kubernetes/website** | [Mark deprecated Kustomize fields](https://github.com/kubernetes/website/pull/62915) | 🔍 In review |
 
 ---
 
-## 📈 Market Report — *Language Futures*
+## 🚀 Featured Stories
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### TokenSentry
+AI prompt & token optimization — model-aware analyzer, local-first, with a PR token-cost GitHub Action.
+
+[Read the story ↗](https://github.com/Jani-shiv/TokenSentry)
+
+</td>
+<td width="50%" valign="top">
+
+### RHCSA Study Guide
+Interactive EX200 study guide — 17 Linux topics with hands-on examples.
+
+[Read the story ↗](https://github.com/Jani-shiv/rhcsa-study-guide)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### kube-triage
+Kubernetes troubleshooting toolkit, written in Go.
+
+[Read the story ↗](https://github.com/Jani-shiv/kube-triage)
+
+</td>
+<td width="50%" valign="top">
+
+### pipeline-doctor
+CI/CD pipeline diagnostics, written in Python.
+
+[Read the story ↗](https://github.com/Jani-shiv/pipeline-doctor)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Elastic Observability Lab
+OpenTelemetry + FastAPI + Elastic Stack observability platform.
+
+[Read the story ↗](https://github.com/Jani-shiv/elastic-observability-lab)
+
+</td>
+<td width="50%" valign="top">
+
+### Elastic Community Studio
+AI-powered, brand-compliant poster automation for Elastic User Groups.
+
+[Read the story ↗](https://github.com/Jani-shiv/elastic-community-studio)
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⚙️ The Toolbox
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jani-shiv&theme=tokyonight" alt="Top languages" width="480" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,aws,docker,kubernetes,terraform,jenkins,githubactions,python,git,nginx,mysql,postgres,grafana,prometheus,figma&perline=8" alt="Tech stack"/>
 </p>
 
 ---
 
-## 🏆 Awards & Certifications — *Society Pages*
-
-- 🎖️ **Red Hat Certified System Administrator (RHCSA)** — *"He can chmod with the best of them"*
-- 🧑‍🤝‍🧑 **Elastic UG Gujarat Chapter Leader** — *Community builder for the Elastic User Group in Gujarat*
-- 🎓 **Master's in DevOps** — *AI × DevOps Engineer*
-- ✍️ **Medium writer · Open source** — *Building in public, one commit at a time*
-
----
-
-## 📬 Letters to the Editor
+## 📊 By the Numbers
 
 <p align="center">
-  <a href="https://linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://shiv-jani.medium.com"><img src="https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://github.com/Jani-shiv"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-<p align="center"><b>Ask me about:</b> DevOps · Kubernetes · AWS · Linux · Automation · Why YAML indentation is a personality test</p>
-
----
-
-<p align="center">
-  <i>"Automation is not about replacing humans — it's about empowering them to do more meaningful work."</i>
+  <img width="90%" src="https://streak-stats.demolab.com?user=Jani-shiv&theme=default&hide_border=true&background=f7f2e7&ring=b91c1c&fire=b91c1c&currStreakLabel=111111"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jani-shiv/Jani-shiv/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+  <img src="./assets/footer.svg" width="100%" alt=""/>
 </p>
