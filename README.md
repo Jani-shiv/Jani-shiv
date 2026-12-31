@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Shiv Jani — Master's in DevOps" width="100%" />
+  <img src="./assets/header.svg" alt="THE DAILY BUILD — Shiv Jani, Master's in DevOps" width="100%" />
 </p>
 
-<h3 align="center">DevOps & Cloud Engineer &nbsp;·&nbsp; AI × Infrastructure &nbsp;·&nbsp; Linux Enthusiast</h3>
+<h3 align="center">AI × DevOps Engineer &nbsp;·&nbsp; Elastic UG Gujarat Chapter Leader &nbsp;·&nbsp; RHCSA</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -23,7 +23,7 @@
 
 ### 👤 About the Editor-in-Chief
 
-🎓 **Master's in Computer Applications (MCA)** — the foundation of it all
+🎓 **Master's in DevOps** — the foundation of it all
 
 ☁️ **DevOps & Cloud Engineer** building infrastructure that doesn't wake people up at 3 AM (mostly)
 
@@ -40,7 +40,7 @@
 </td>
 <td width="42%" valign="top">
 
-<img src="./assets/stats-card.svg" alt="By the numbers" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jani-shiv&theme=tokyo-night&hide_border=true" alt="By the numbers" width="100%" />
 
 <img src="https://streak-stats.demolab.com?user=Jani-shiv&theme=graywhite&hide_border=true&background=F7F3E9&ring=1A1A1A&fire=B91C1C&currStreakLabel=1A1A1A&sideLabels=1A1A1A&dates=555555" alt="Streak" width="100%" />
 
@@ -105,7 +105,7 @@
 ## 📈 Market Report — *Language Futures*
 
 <p align="center">
-  <img src="./assets/langs-card.svg" alt="Top languages" width="480" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jani-shiv&theme=tokyonight" alt="Top languages" width="480" />
 </p>
 
 ---
@@ -113,9 +113,9 @@
 ## 🏆 Awards & Certifications — *Society Pages*
 
 - 🎖️ **Red Hat Certified System Administrator (RHCSA)** — *"He can chmod with the best of them"*
-- ☁️ **AWS Certified Solutions Architect** — *"Knows which services to blame"*
-- 🐳 **Docker Certified Associate** — *"It's not a VM, and he'll tell you why"*
-- ☸️ **CKA (Kubernetes Administrator)** — *In progress; the cluster fears him already*
+- 🧑‍🤝‍🧑 **Elastic UG Gujarat Chapter Leader** — *Community builder for the Elastic User Group in Gujarat*
+- 🎓 **Master's in DevOps** — *AI × DevOps Engineer*
+- ✍️ **Medium writer · Open source** — *Building in public, one commit at a time*
 
 ---
 
