@@ -1,27 +1,21 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Shiv Jani — DevOps & Cloud Engineer" width="100%" />
+  <img src="./assets/header.svg" alt="Shiv Jani — Master's in DevOps" width="100%" />
 </p>
 
-<h3 align="center">🎓 Master's in Computer Applications &nbsp;·&nbsp; ☁️ DevOps & Cloud Engineer &nbsp;·&nbsp; 🐧 Linux Enthusiast</h3>
+<h3 align="center">DevOps & Cloud Engineer &nbsp;·&nbsp; AI × Infrastructure &nbsp;·&nbsp; Linux Enthusiast</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/RHCSA-Red_Hat_Certified-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="RHCSA" />
-  <img src="https://img.shields.io/badge/AWS-Solutions_Architect-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Kubernetes-CKA_in_Progress-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CKA" />
-  <img src="https://img.shields.io/badge/Docker-Certified_Associate-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://shiv-jani.medium.com"><img src="https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Jani-shiv&style=flat-square&color=0e75b6&label=Profile+Views" alt="Profile views" />
+  <a href="https://linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://shiv-jani.medium.com"><img src="https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://hub.docker.com/u/shivjani712"><img src="https://img.shields.io/badge/Docker_Hub-shivjani712-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Jani-shiv&style=for-the-badge&color=0e75b6&label=Profile+Views" alt="Profile views" />
 </p>
 
 ---
 
 ## 🗞️ The Front Page
 
-> **AHMEDABAD, INDIA** — In a stunning turn of events, a local DevOps engineer has reportedly automated yet another manual process, bringing his total count of "things that now deploy themselves" to a number witnesses describe as "frankly concerning." The engineer, identified as **Shiv Jani**, was last seen whispering *"but what if it was a pipeline?"* to a coffee machine. The coffee machine now has a health-check endpoint.
+> **AHMEDABAD, INDIA** — A local engineer, identified as **Shiv Jani**, has reportedly automated yet another manual process, bringing his total count of "things that now deploy themselves" to a number witnesses describe as "frankly concerning." He was last seen whispering *"but what if it was a pipeline?"* to a coffee machine. The coffee machine now has a health-check endpoint.
 
 <table>
 <tr>
@@ -33,11 +27,11 @@
 
 ☁️ **DevOps & Cloud Engineer** building infrastructure that doesn't wake people up at 3 AM (mostly)
 
-🐧 **Linux enthusiast** — daily driver, first love, occasional nemesis
+🤖 Building at the intersection of **AI × DevOps** — even the robots need someone to deploy them
+
+🐧 **RHCSA-certified Linux enthusiast** — daily driver, first love, occasional nemesis
 
 ☸️ Deep in **Kubernetes, GitOps & cloud-native** everything
-
-🤖 Exploring **AI infrastructure** — because even the robots need someone to deploy them
 
 ✍️ Writes **daily** on Medium about DevOps, Kubernetes & AI infra
 
