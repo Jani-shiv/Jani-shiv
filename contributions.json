@@ -1,9 +1,9 @@
 {
   "username": "Jani-shiv",
-  "total_contributions": 835,
+  "total_contributions": 884,
   "current_streak": 1,
   "longest_streak": 6,
-  "active_days": 77,
+  "active_days": 78,
   "busiest_day": {
     "date": "2026-12-27",
     "count": 108
@@ -46,25 +46,21 @@
       "count": 59
     },
     {
-      "month": "Oct",
-      "count": 59
-    },
-    {
       "month": "Nov",
       "count": 206
     },
     {
       "month": "Dec",
-      "count": 162
+      "count": 211
+    },
+    {
+      "month": "Dec",
+      "count": 211
     }
   ],
   "weeks": [
     {
       "contributionDays": [
-        {
-          "date": "2025-12-30",
-          "contributionCount": 0
-        },
         {
           "date": "2025-12-31",
           "contributionCount": 0
@@ -1732,6 +1728,10 @@
         {
           "date": "2026-12-30",
           "contributionCount": 2
+        },
+        {
+          "date": "2026-12-31",
+          "contributionCount": 49
         }
       ]
     }
@@ -1741,7 +1741,7 @@
     {
       "name": "rhcsa-study-guide",
       "description": "Interactive web-based study guide for Red Hat Certified System Administrator (RHCSA) EX200 exam. Covers all 17 essential Linux topics with detailed chapters and hands-on examples.",
-      "stargazers_count": 11,
+      "stargazers_count": 12,
       "forks_count": 7,
       "language": "HTML",
       "language_color": "#e34c26",
@@ -1755,6 +1755,15 @@
       "language": "TypeScript",
       "language_color": "#3178c6",
       "html_url": "https://github.com/Jani-shiv/MyCycleCare"
+    },
+    {
+      "name": "dockwall",
+      "description": "UFW said DENY. Postgres was open to the internet. DockWall shows what Docker actually published vs what your firewall says \u2014 read-only exposure scan.",
+      "stargazers_count": 2,
+      "forks_count": 2,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "html_url": "https://github.com/Jani-shiv/dockwall"
     },
     {
       "name": "elastic-community-studio",
@@ -1782,16 +1791,7 @@
       "language": "TypeScript",
       "language_color": "#3178c6",
       "html_url": "https://github.com/Jani-shiv/Portfolio-2.0"
-    },
-    {
-      "name": "Django-Beginning-Task",
-      "description": "Beautiful Django beginner projects with modern UI, animations, and clean code.",
-      "stargazers_count": 2,
-      "forks_count": 0,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "html_url": "https://github.com/Jani-shiv/Django-Beginning-Task"
     }
   ],
-  "generated_at": "2026-12-30T13:30:35.742995Z"
+  "generated_at": "2026-12-31T13:46:20.248711Z"
 }
