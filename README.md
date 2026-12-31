@@ -1,12 +1,21 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="The Shiv Jani Times" width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/header.svg" alt="Shiv Jani — DevOps & Cloud Engineer" width="100%" />
+</p>
 
-<div align="center">
+<h3 align="center">🎓 Master's in Computer Applications &nbsp;·&nbsp; ☁️ DevOps & Cloud Engineer &nbsp;·&nbsp; 🐧 Linux Enthusiast</h3>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=24&duration=3000&pause=1000&color=1A1A1A&center=true&vCenter=true&width=700&lines=EXTRA!+EXTRA!+Read+all+about+it!;Local+Engineer+Automates+Everything;Kubernetes+Cluster+Achieves+99.99%25+Uptime;Man+Discovers+YAML+Indentation+Is+A+Lifestyle)](https://git.io/typing-svg)
+<p align="center">
+  <img src="https://img.shields.io/badge/RHCSA-Red_Hat_Certified-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="RHCSA" />
+  <img src="https://img.shields.io/badge/AWS-Solutions_Architect-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Kubernetes-CKA_in_Progress-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CKA" />
+  <img src="https://img.shields.io/badge/Docker-Certified_Associate-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://shiv-jani.medium.com"><img src="https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Jani-shiv&style=flat-square&color=0e75b6&label=Profile+Views" alt="Profile views" />
+</p>
 
 ---
 
@@ -16,26 +25,26 @@
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="58%" valign="top">
 
 ### 👤 About the Editor-in-Chief
 
 🎓 **Master's in Computer Applications (MCA)** — the foundation of it all
 
-☁️ **DevOps Engineer** building infrastructure that doesn't wake people up at 3 AM (mostly)
+☁️ **DevOps & Cloud Engineer** building infrastructure that doesn't wake people up at 3 AM (mostly)
 
 🐧 **Linux enthusiast** — daily driver, first love, occasional nemesis
 
-☸️ Currently deep in **Kubernetes, GitOps & cloud-native** everything
+☸️ Deep in **Kubernetes, GitOps & cloud-native** everything
 
 🤖 Exploring **AI infrastructure** — because even the robots need someone to deploy them
 
 ✍️ Writes **daily** on Medium about DevOps, Kubernetes & AI infra
 
-🎯 Motto: *"If you did it twice, automate it. If you did it once, you probably will do it twice."*
+🎯 *"If you did it twice, automate it. If you did it once, you probably will do it twice."*
 
 </td>
-<td width="38%" valign="top">
+<td width="42%" valign="top">
 
 <img src="./assets/stats-card.svg" alt="By the numbers" width="100%" />
 
@@ -101,11 +110,9 @@
 
 ## 📈 Market Report — *Language Futures*
 
-<div align="center">
-
-<img src="./assets/langs-card.svg" alt="Top languages" width="480" />
-
-</div>
+<p align="center">
+  <img src="./assets/langs-card.svg" alt="Top languages" width="480" />
+</p>
 
 ---
 
@@ -120,24 +127,24 @@
 
 ## 📬 Letters to the Editor
 
-<div align="center">
+<p align="center">
+  <a href="https://linkedin.com/in/shiv-jani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://shiv-jani.medium.com"><img src="https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://github.com/Jani-shiv"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shiv-jani)
-[![Medium](https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://shiv-jani.medium.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jani-shiv)
-
-**Ask me about:** DevOps · Kubernetes · AWS · Linux · Automation · Why YAML indentation is a personality test
-
-</div>
+<p align="center"><b>Ask me about:</b> DevOps · Kubernetes · AWS · Linux · Automation · Why YAML indentation is a personality test</p>
 
 ---
 
-<div align="center">
+<p align="center">
+  <i>"Automation is not about replacing humans — it's about empowering them to do more meaningful work."</i>
+</p>
 
-### 🗞️ *"Automation is not about replacing humans — it's about empowering them to do more meaningful work."*
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jani-shiv/Jani-shiv/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+</p>
 
-![Snake](https://raw.githubusercontent.com/Jani-shiv/Jani-shiv/output/github-contribution-grid-snake.svg)
-
-<img src="./assets/footer.svg" alt="Footer" width="100%" />
-
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+</p>
