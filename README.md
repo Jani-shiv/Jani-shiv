@@ -1,55 +1,45 @@
 <div align="center">
+  <img src="./assets/header.svg" alt="The Shiv Jani Times" width="100%" />
+</div>
 
-# 🗞️ THE DAILY COMMIT
-### *All the Code That's Fit to Ship*
+<div align="center">
 
-**Vol. 2026 · No. 363 · Ahmedabad Edition · Sunday, 27 December 2026 · Price: One Star ⭐**
-
-![Profile Views](https://komarev.com/ghpvc/?username=Jani-shiv&style=flat-square&color=1a1a2e&label=READERS)
-
----
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=24&duration=3000&pause=1000&color=1A1A1A&center=true&vCenter=true&width=700&lines=EXTRA!+EXTRA!+Read+all+about+it!;Local+Engineer+Automates+Everything;Kubernetes+Cluster+Achieves+99.99%25+Uptime;Man+Discovers+YAML+Indentation+Is+A+Lifestyle)](https://git.io/typing-svg)
 
 </div>
 
-## 📰 EXTRA! EXTRA! LOCAL ENGINEER AUTOMATES EVERYTHING — AGAIN
-
-> **AHMEDABAD** — In a stunning display of efficiency, DevOps engineer **Shiv Jani** has reportedly automated yet another manual process, bringing his total count of "things that now deploy themselves" to a number that witnesses describe as "frankly concerning." Colleagues confirm he was last seen whispering *"but what if it was a pipeline?"* to a coffee machine.
-
-> When reached for comment, the coffee machine declined to respond, but sources say it now has a health check endpoint.
-
 ---
 
-## 📋 TODAY'S HEADLINES
+## 🗞️ The Front Page
 
-| Section | Story |
-|---------|-------|
-| **A1 · Infrastructure** | Kubernetes cluster achieves 99.99% uptime; engineer still refreshes Grafana every 4 minutes "just in case" |
-| **A2 · CI/CD** | Pipeline goes green on first try; team investigates possible witchcraft |
-| **B1 · Cloud** | AWS bill comes in under budget; finance department requests recount |
-| **B2 · Containers** | Docker image shrinks from 2.1GB to 47MB; "I just removed node_modules," hero explains |
-| **C1 · Linux** | Man configures Arch Linux, tells everyone within a 5km radius |
-| **C2 · Security** | Secrets found in .env file; .env file found in git history; git history rewritten at 3 AM |
-
----
-
-## 👤 ABOUT THE EDITOR-IN-CHIEF
+> **AHMEDABAD, INDIA** — In a stunning turn of events, a local DevOps engineer has reportedly automated yet another manual process, bringing his total count of "things that now deploy themselves" to a number witnesses describe as "frankly concerning." The engineer, identified as **Shiv Jani**, was last seen whispering *"but what if it was a pipeline?"* to a coffee machine. The coffee machine now has a health-check endpoint.
 
 <table>
 <tr>
-<td width="60%">
+<td width="62%" valign="top">
 
-**Shiv Jani** — DevOps Engineer, Linux enthusiast, and professional YAML whisperer based in India. Specializes in building infrastructure that doesn't wake people up at 3 AM (mostly).
+### 👤 About the Editor-in-Chief
 
-**Beat:** Cloud automation, container orchestration, CI/CD pipelines, and making servers behave.
+🎓 **Master's in Computer Applications (MCA)** — the foundation of it all
 
-**Currently investigating:** GitOps with ArgoCD, service meshes, and why that one pod keeps restarting.
+☁️ **DevOps Engineer** building infrastructure that doesn't wake people up at 3 AM (mostly)
 
-**Motto:** *"If you did it twice, automate it. If you did it once, you probably will do it twice."*
+🐧 **Linux enthusiast** — daily driver, first love, occasional nemesis
+
+☸️ Currently deep in **Kubernetes, GitOps & cloud-native** everything
+
+🤖 Exploring **AI infrastructure** — because even the robots need someone to deploy them
+
+✍️ Writes **daily** on Medium about DevOps, Kubernetes & AI infra
+
+🎯 Motto: *"If you did it twice, automate it. If you did it once, you probably will do it twice."*
 
 </td>
-<td width="40%">
+<td width="38%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Jani-shiv&show_icons=true&theme=gruvbox&hide_border=true&bg_color=0d1117" alt="Stats" />
+<img src="./assets/stats-card.svg" alt="By the numbers" width="100%" />
+
+<img src="https://streak-stats.demolab.com?user=Jani-shiv&theme=graywhite&hide_border=true&background=F7F3E9&ring=1A1A1A&fire=B91C1C&currStreakLabel=1A1A1A&sideLabels=1A1A1A&dates=555555" alt="Streak" width="100%" />
 
 </td>
 </tr>
@@ -57,7 +47,20 @@
 
 ---
 
-## 🛠️ THE TOOLBOX — *Classified Ads Section*
+## 📋 Today's Headlines
+
+| Section | Story |
+|---|---|
+| **A1 · Infrastructure** | Kubernetes cluster achieves 99.99% uptime; engineer still refreshes Grafana every 4 minutes "just in case" |
+| **A2 · CI/CD** | Pipeline goes green on first try; team investigates possible witchcraft |
+| **B1 · Cloud** | AWS bill comes in under budget; finance department requests recount |
+| **B2 · Containers** | Docker image shrinks from 2.1 GB to 47 MB; "I just removed node_modules," hero explains |
+| **C1 · Linux** | Man configures his system perfectly, tells everyone within a 5 km radius |
+| **C2 · Security** | Secrets found in .env; .env found in git history; history rewritten at 3 AM |
+
+---
+
+## 🛠️ The Toolbox — *Classified Ads*
 
 **☁️ CLOUD & INFRASTRUCTURE** — *For sale: one slightly used EC2 instance, barely haunted*
 
@@ -96,19 +99,17 @@
 
 ---
 
-## 📈 MARKET REPORT — *Language Futures*
+## 📈 Market Report — *Language Futures*
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jani-shiv&layout=compact&theme=gruvbox&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-
-<img src="https://streak-stats.demolab.com?user=Jani-shiv&theme=gruvbox&hide_border=true&background=0D1117" alt="Streak" />
+<img src="./assets/langs-card.svg" alt="Top languages" width="480" />
 
 </div>
 
 ---
 
-## 🏆 AWARDS & CERTIFICATIONS — *Society Pages*
+## 🏆 Awards & Certifications — *Society Pages*
 
 - 🎖️ **Red Hat Certified System Administrator (RHCSA)** — *"He can chmod with the best of them"*
 - ☁️ **AWS Certified Solutions Architect** — *"Knows which services to blame"*
@@ -117,12 +118,12 @@
 
 ---
 
-## 📬 LETTERS TO THE EDITOR
+## 📬 Letters to the Editor
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shiv-jani)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jani-shiv.github.io)
+[![Medium](https://img.shields.io/badge/Medium-Daily_Writing-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://shiv-jani.medium.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jani-shiv)
 
 **Ask me about:** DevOps · Kubernetes · AWS · Linux · Automation · Why YAML indentation is a personality test
@@ -135,12 +136,8 @@
 
 ### 🗞️ *"Automation is not about replacing humans — it's about empowering them to do more meaningful work."*
 
-**— The Daily Commit, Editorial Board**
+![Snake](https://raw.githubusercontent.com/Jani-shiv/Jani-shiv/output/github-contribution-grid-snake.svg)
 
-![Snake](https://raw.githubusercontent.com/Jani-shiv/Jani-shiv/output/github-contribution-grid-snake-dark.svg)
-
-*© 2026 The Daily Commit · Printed on 100% recycled electrons · No servers were harmed in the making of this README*
-
-⭐ **Subscribe today — star a repo!** ⭐
+<img src="./assets/footer.svg" alt="Footer" width="100%" />
 
 </div>
