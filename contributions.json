@@ -1,9 +1,9 @@
 {
   "username": "Jani-shiv",
-  "total_contributions": 884,
+  "total_contributions": 887,
   "current_streak": 1,
   "longest_streak": 6,
-  "active_days": 78,
+  "active_days": 79,
   "busiest_day": {
     "date": "2026-12-27",
     "count": 108
@@ -54,17 +54,13 @@
       "count": 211
     },
     {
-      "month": "Dec",
-      "count": 211
+      "month": "Jan",
+      "count": 18
     }
   ],
   "weeks": [
     {
       "contributionDays": [
-        {
-          "date": "2025-12-31",
-          "contributionCount": 0
-        },
         {
           "date": "2026-01-01",
           "contributionCount": 0
@@ -1732,6 +1728,10 @@
         {
           "date": "2026-12-31",
           "contributionCount": 49
+        },
+        {
+          "date": "2027-01-01",
+          "contributionCount": 3
         }
       ]
     }
@@ -1793,5 +1793,5 @@
       "html_url": "https://github.com/Jani-shiv/Portfolio-2.0"
     }
   ],
-  "generated_at": "2026-12-31T13:46:20.248711Z"
+  "generated_at": "2027-01-01T14:20:41.755960Z"
 }
