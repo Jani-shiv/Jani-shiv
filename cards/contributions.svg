@@ -182,14 +182,14 @@
       </g>
 
       <g class="bar-11">
-        <rect x="940" y="222.9383886255924" width="60" height="17.061611374407583" rx="4" fill="#FF6B35"/>
+        <rect x="940" y="215.35545023696682" width="60" height="24.644549763033176" rx="4" fill="#FF6B35"/>
         
-            <animate attributeName="height" from="0" to="17.061611374407583" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
-            <animate attributeName="y" from="240" to="222.9383886255924" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+            <animate attributeName="height" from="0" to="24.644549763033176" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+            <animate attributeName="y" from="240" to="215.35545023696682" dur="600ms" begin="880ms" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
 
         <text x="970.0" y="265" font-family="ProfileFont" font-size="11" fill="#9198a1" text-anchor="middle">Jan</text>
-        <text x="970.0" y="214.9383886255924" font-family="ProfileFont" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle" opacity="0">
-          <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="1480ms" fill="freeze"/>18
+        <text x="970.0" y="207.35545023696682" font-family="ProfileFont" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle" opacity="0">
+          <animate attributeName="opacity" from="0" to="1" dur="200ms" begin="1480ms" fill="freeze"/>26
         </text>
       </g>
 
@@ -204,7 +204,7 @@
     </g>
     <g transform="translate(300, 30)">
       <rect x="0" y="0" width="280" height="50" rx="8" fill="#12261b"/>
-      <text x="140" y="22" font-family="ProfileFont" font-size="20" font-weight="600" fill="#3fb950" text-anchor="middle" class="stat-value">79</text>
+      <text x="140" y="22" font-family="ProfileFont" font-size="20" font-weight="600" fill="#3fb950" text-anchor="middle" class="stat-value">80</text>
       <text x="140" y="42" font-family="ProfileFont" font-size="11" fill="#9198a1" text-anchor="middle">Active Days</text>
     </g>
     <g transform="translate(600, 30)">
